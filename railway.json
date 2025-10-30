@@ -1,0 +1,15 @@
+{
+  "projectName": "rentcambodia-backend",
+  "plugins": [
+    {
+      "name": "postgresql"
+    }
+  ],
+  "services": [
+    {
+      "name": "backend",
+      "path": "backend",
+      "startCommand": "node index.js"
+    }
+  ]
+}
